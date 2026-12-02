@@ -1,0 +1,501 @@
+<!doctype html>
+<html>
+    <meta charset="UTF-8">
+    <meta>
+    <head>
+        <link href="https://googleapis.com" rel="stylesheet">
+
+        <link rel="stylesheet" href="shopping.css">
+        <title>
+            Jumia Ghana|Online Shopping
+            </title>
+        </head>
+        <body>
+            <div class="top-row">
+    <a href="#" class="sell-link">Sell on Jumia</a>
+    <div class="services">
+        <span>JUMIA</span>
+<span>PAY</span>
+    <span>DELIVERY</span>
+    <span>FORCE</span>
+</div>
+</div>
+
+            <header class="jumia-header">
+                <div class="main-header">
+            <a href="#" class="logo"></a>
+                    <a href="#" class="jumia-logo" aria-label="Jumia">
+  <svg width="136" height="30" viewBox="0 0 185 40" fill="none" xmlns="http://w3.org">
+    <!-- J -->
+    <path d="M16.5 4H23.2V26.5C23.2 33.2 18.8 36.8 11.8 36.8C9.2 36.8 6.8 36.3 5 35.6L6.2 30.1C7.6 30.6 9.3 31 11.1 31C14.8 31 16.5 29.1 16.5 25.4V4Z" fill="#282828"/>
+    
+    <!-- U -->
+    <path d="M30.5 4H37.2V22.4C37.2 27.6 39.8 30.4 44.3 30.4C48.8 30.4 51.4 27.6 51.4 22.4V4H58.1V22.7C58.1 31.4 52.8 36.4 44.3 36.4C35.8 36.4 30.5 31.4 30.5 22.7V4Z" fill="#282828"/>
+    
+    <!-- M (with rounded top corners) -->
+    <path d="M66.2 35.8V7.6C66.2 5.3 67.8 3.8 69.9 3.8C71.3 3.8 72.5 4.5 73.4 5.7L83.5 19.6L93.6 5.7C94.5 4.5 95.7 3.8 97.1 3.8C99.2 3.8 100.8 5.3 100.8 7.6V35.8H94.2V15.4L85.4 27.3C84.5 28.5 82.5 28.5 81.6 27.3L72.8 15.4V35.8H66.2Z" fill="#282828"/>
+    
+    <!-- I -->
+    <path d="M108.8 4H115.5V35.8H108.8V4Z" fill="#282828"/>
+    
+    <!-- A (with rounded apex) -->
+    <path d="M134.5 5.6C135.4 4.2 136.6 3.6 138 3.6C139.4 3.6 140.6 4.2 141.5 5.6L155.8 35.8H148.5L145.4 28.9H130.6L127.5 35.8H120.2L134.5 5.6ZM133.1 23.3H142.9L138 12.2L133.1 23.3Z" fill="#282828"/>
+    
+    <!-- Orange Circle -->
+    <circle cx="170" cy="20" r="13.5" fill="#F68B1E"/>
+    
+    <!-- White Star Inside Circle -->
+    <path d="M170 10.2L172.8 16.1L179.3 16.9L174.5 21.4L175.7 27.8L170 24.7L164.3 27.8L165.5 21.4L160.7 16.9L167.2 16.1L170 10.2Z" fill="#FFFFFF"/>
+  </svg>
+</a>
+
+
+
+    
+
+            <div class="Search-box">
+                <input type="text" placeholder="Search products,brands and categories">
+                <button class="Search" onclick="filterProducts()">Search</button>
+                </div>
+                <div class="header-actions">
+<div class="header-actions">
+  <button class="action-btn" onclick="openSignInModal()">👤 Account</button>
+  <button class="action-btn" onclick="openLiveChat()">❓ Help</button>
+  <button class="actions" onclick="openCartDrawer()">🛒 Cart</button>
+</div>
+</header>
+
+                </header>
+
+ 
+ <section class="hero-slider" id="heroSlider">
+  <div class="slides-track" id="slidesTrack">
+    <div class="slide"><img src="Santa1.jpg" alt="Jumia Banner 1" /></div>
+    <div class="slide"><img src="prom2.png" alt="Jumia Banner 2" /></div>
+    <div class="slide"><img src="december 3.jpg" alt="Jumia Banner 3" /></div>
+    <div class="slide"><img src="Fashion_Slider_4.jpg" alt="Jumia Banner 4" /></div>
+    <div class="slide"><img src="image5.png" alt="Jumia Banner 5" /></div>
+  </div>
+
+  <button class="slider-arrow prev-arrow" onclick="moveSlide(-1)">❮</button>
+  <button class="slider-arrow next-arrow" onclick="moveSlide(1)">❯</button>
+
+  <div class="slider-dots" id="sliderDots">
+    <span class="dot active" onclick="goToSlide(0)"></span>
+    <span class="dot" onclick="goToSlide(1)"></span>
+    <span class="dot" onclick="goToSlide(2)"></span>
+    <span class="dot" onclick="goToSlide(3)"></span>
+    <span class="dot" onclick="goToSlide(4)"></span>
+  </div>
+</section>
+
+            <section class="essentials-wrap">
+  <h2 class="essentials-heading">Your essentials all in one place</h2>
+
+<div class="box-row">
+ <!-- Card 1 : holiday-->
+  <div class="box" onclick="showBannerNotice('🚚 Free Delivery unlocked on orders over GH₵ 150!')">
+    <img src="holiday.gif" alt="Free Delivery" class="full-card-img" />
+  </div>
+
+<!-- Card 2: Free Delivery -->
+  <div class="box" onclick="showBannerNotice('🚚 Free Delivery unlocked on orders over GH₵ 150!')">
+    <img src="Free_Delivery.png" alt="Free Delivery" class="full-card-img" />
+  </div>
+
+  <!-- Card 3: Call to Order -->
+  <div class="box" onclick="openOrderModal()">
+    <img src="Call_to_Order.png" alt="Call to Order" class="full-card-img" />
+  </div>
+
+  <!-- Card 4: Discount @Checkout -->
+  <div class="box" onclick="showBannerNotice('🏷️ Promo code JUMIA10 copied! Use it at checkout for an extra 10% off.')">
+    <img src="Discount-Checkout.png" alt="Discount @Checkout" class="full-card-img" />
+  </div>
+
+  <!-- Falaa deal-->
+  <div class="box" onclick="showBannerNotice('🚚 Free Delivery unlocked on orders over GH₵ 150!')">
+    <img src="Falaa_Deals.png" alt="Free Delivery" class="full-card-img" />
+  </div>
+
+  <!-- Card 3 : cash-->
+  <div class="box" onclick="showBannerNotice('🚚 Free Delivery unlocked on orders over GH₵ 150!')">
+    <img src="cash.gif" alt="Free Delivery" class="full-card-img" />
+  </div>
+
+</div>
+
+   
+<section class="flash-sales-box">
+  <!-- Top Header Row -->
+  <div class="flash-top">
+    <div class="flash-title-group">
+      <h2>Flash Sales</h2>
+      <span class="flash-timer">🕒 00h : 00m : 00s</span>
+    </div>
+    <button class="see-all-btn">See All →</button>
+  </div>
+
+  <!-- Horizontal Scrollable Product Row -->
+  <div class="flash-row">
+    <!-- Card 1 -->
+    <div class="flash-card">
+      <div class="img-wrap">
+        <img src="bracelet.jpg" alt="Bracelet" />
+        <button class="plus-btn">+</button>
+      </div>
+      <div class="stock-bar stock-ok">49 items in stock</div>
+      <div class="card-info">
+        <p class="item-name">Fengshui rich brave wealth bracelet +...</p>
+        <p class="item-rating">⭐ <span>3.7 (164)</span></p>
+        <p class="item-price">GH₵ 23</p>
+        <div class="price-row">
+          <span class="old-price">GH₵ 40</span>
+          <span class="green-discount">-43%</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 (Low Stock Pink Bar) -->
+    <div class="flash-card">
+      <div class="img-wrap">
+        <img src="Men ring.jpg" alt="Rings" />
+        <button class="plus-btn">+</button>
+      </div>
+      <div class="stock-bar stock-low">1 item left</div>
+      <div class="card-info">
+        <p class="item-name">iyooyoo 2 PCs Set Stainless Male Ring...</p>
+        <p class="item-rating">⭐ <span>3.6 (39)</span></p>
+        <p class="item-price">GH₵ 32</p>
+        <div class="price-row">
+          <span class="old-price">GH₵ 41</span>
+          <span class="green-discount">-22%</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="flash-card">
+      <div class="img-wrap">
+        <img src="Mens shirt.jpeg" alt="Shirt" />
+        <button class="plus-btn">+</button>
+      </div>
+      <div class="stock-bar stock-ok">48 items in stock</div>
+      <div class="card-info">
+        <p class="item-name">AIDAILU Men's Shirts Casual Long Sleeve...</p>
+        <p class="item-rating">⭐ <span>3.4 (139)</span></p>
+        <p class="item-price"><small>From</small> GH₵ 64</p>
+        <div class="price-row">
+          <span class="old-price">GH₵ 156</span>
+          <span class="green-discount">-59%</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="flash-card">
+      <div class="img-wrap">
+        <img src="Mens watch.jpg" alt="Watch" />
+        <button class="plus-btn">+</button>
+      </div>
+      <div class="stock-bar stock-ok">49 items in stock</div>
+      <div class="card-info">
+        <p class="item-name">Men's Luxury Quartz Wristwatch Business...</p>
+        <p class="item-rating">⭐ <span>3.5 (17)</span></p>
+        <p class="item-price">GH₵ 39</p>
+        <div class="price-row">
+          <span class="old-price">GH₵ 91</span>
+          <span class="green-discount">-57%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+</section>
+
+<footer class="jumia-footer">
+  <!-- Upper Dark Charcoal Strip -->
+  <div class="footer-top">
+    <div class="footer-container footer-top-grid">
+      
+      <!-- Left: White JUMIA SVG Logo -->
+      <div class="footer-logo">
+        <svg width="145" height="32" viewBox="0 0 185 40" fill="none" xmlns="http://w3.org">
+          <path d="M16.5 4H23.2V26.5C23.2 33.2 18.8 36.8 11.8 36.8C9.2 36.8 6.8 36.3 5 35.6L6.2 30.1C7.6 30.6 9.3 31 11.1 31C14.8 31 16.5 29.1 16.5 25.4V4Z" fill="#FFFFFF"/>
+          <path d="M30.5 4H37.2V22.4C37.2 27.6 39.8 30.4 44.3 30.4C48.8 30.4 51.4 27.6 51.4 22.4V4H58.1V22.7C58.1 31.4 52.8 36.4 44.3 36.4C35.8 36.4 30.5 31.4 30.5 22.7V4Z" fill="#FFFFFF"/>
+          <path d="M66.2 35.8V7.6C66.2 5.3 67.8 3.8 69.9 3.8C71.3 3.8 72.5 4.5 73.4 5.7L83.5 19.6L93.6 5.7C94.5 4.5 95.7 3.8 97.1 3.8C99.2 3.8 100.8 5.3 100.8 7.6V35.8H94.2V15.4L85.4 27.3C84.5 28.5 82.5 28.5 81.6 27.3L72.8 15.4V35.8H66.2Z" fill="#FFFFFF"/>
+          <path d="M108.8 4H115.5V35.8H108.8V4Z" fill="#FFFFFF"/>
+          <path d="M134.5 5.6C135.4 4.2 136.6 3.6 138 3.6C139.4 3.6 140.6 4.2 141.5 5.6L155.8 35.8H148.5L145.4 28.9H130.6L127.5 35.8H120.2L134.5 5.6ZM133.1 23.3H142.9L138 12.2L133.1 23.3Z" fill="#FFFFFF"/>
+          <circle cx="170" cy="20" r="13.5" fill="#F68B1E"/>
+          <path d="M170 10.2L172.8 16.1L179.3 16.9L174.5 21.4L175.7 27.8L170 24.7L164.3 27.8L165.5 21.4L160.7 16.9L167.2 16.1L170 10.2Z" fill="#FFFFFF"/>
+        </svg>
+      </div>
+
+      <!-- Center: Newsletter Signup -->
+      <div class="footer-newsletter">
+        <h4>NEW TO JUMIA?</h4>
+        <p>Subscribe to our newsletter to get updates on our latest offers, you can unsubscribe at any time as described in Privacy Policy.</p>
+        <p class="legal-line">To subscribe to our newsletter, you must first read and agree to Jumia's <a href="#">I accept the Legal Terms</a></p>
+
+        <label class="checkbox-row">
+          <input type="checkbox" id="privacyCheck" />
+          <span>I agree to Jumia's Privacy and Cookie Policy. You can unsubscribe from newsletters at any time.</span>
+        </label>
+
+        <div class="newsletter-form">
+          <div class="email-input-wrap">
+            <span>✉️</span>
+            <input type="email" id="newsletterEmail" placeholder="Enter E-mail Address" />
+          </div>
+          <button type="button" class="subscribe-btn" onclick="subscribeNewsletter()">Subscribe</button>
+        </div>
+        <small class="unsub-note">You can unsubscribe at any time as described in Privacy Policy</small>
+      </div>
+
+      <!-- Right: Download App -->
+      <div class="footer-app">
+        <div class="app-header">
+          <span class="app-orange-box">★</span>
+          <div>
+            <h4>DOWNLOAD JUMIA FREE APP</h4>
+            <p>Get access to exclusive offers!</p>
+          </div>
+        </div>
+        <div class="store-buttons">
+          <a href="#" class="store-pill"> <small>Download on the</small> <strong>App Store</strong></a>
+          <a href="#" class="store-pill">▶ <small>GET IT ON</small> <strong>Google Play</strong></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Lower Medium-Dark Gray Links Section -->
+  <div class="footer-bottom">
+    <div class="footer-container footer-links-grid">
+      
+      <!-- Column 1 -->
+      <div class="footer-col">
+        <h4>NEED HELP?</h4>
+        <ul>
+          <li><a href="#">Chat with us</a></li>
+          <li><a href="#">Order by Phone 030 274 0642</a></li>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Contact us</a></li>
+          <li><a href="#">Sitemap</a></li>
+        </ul>
+
+        <h4 style="margin-top: 20px;">USEFUL LINKS</h4>
+        <ul>
+          <li><a href="#">Service Centers</a></li>
+          <li><a href="#">How to buy on Jumia</a></li>
+          <li><a href="#">Pick Up Stations</a></li>
+          <li><a href="#">Delivery timelines and fees</a></li>
+          <li><a href="#">How to return a product on Jumia</a></li>
+          <li><a href="#">Report a Product</a></li>
+          <li><a href="#">Dispute Resolution Policy</a></li>
+          <li><a href="#">Returns & Refund terms and conditions</a></li>
+          <li><a href="#">Returns & Refund Guidelines</a></li>
+          <li><a href="#">Warranty</a></li>
+          <li><a href="#">Second Chance</a></li>
+          <li><a href="#">Jumia Delivery</a></li>
+          <li><a href="#">Black Friday</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 2 -->
+      <div class="footer-col">
+        <h4>ABOUT JUMIA GHANA</h4>
+        <ul>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Jumia careers</a></li>
+          <li><a href="#">Terms and Conditions</a></li>
+          <li><a href="#">Jumia Payment Information Guidelines</a></li>
+          <li><a href="#">Black Friday</a></li>
+          <li><a href="#">Privacy Notice</a></li>
+          <li><a href="#">Cookie Notice</a></li>
+          <li><a href="#">Ship your products with Jumia</a></li>
+          <li><a href="#">Flash Sales</a></li>
+          <li><a href="#">Official Stores</a></li>
+          <li><a href="#">Jumia Blog</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3 -->
+      <div class="footer-col">
+        <h4>MAKE MONEY WITH JUMIA</h4>
+        <ul>
+          <li><a href="#">Sell on Jumia</a></li>
+          <li><a href="#" style="text-decoration: underline;">Vendor Hub</a></li>
+          <li><a href="#">Service charges</a></li>
+          <li><a href="#">Become a Sales Consultant</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4 (2-Column Countries List) -->
+      <div class="footer-col">
+        <h4>JUMIA INTERNATIONAL</h4>
+        <div class="countries-two-col">
+          <ul>
+            <li><a href="#">Côte d'Ivoire</a></li>
+            <li><a href="#">Egypt</a></li>
+            <li><a href="#">Kenya</a></li>
+            <li><a href="#">Maroc</a></li>
+          </ul>
+          <ul>
+            <li><a href="#">Nigeria</a></li>
+            <li><a href="#">Senegal</a></li>
+            <li><a href="#">Uganda</a></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+<!-- Slide-Out Cart & Checkout Drawer -->
+<div class="cart-backdrop" id="cartBackdrop" onclick="if(event.target===this) closeCartDrawer()">
+  <div class="cart-panel">
+    
+    <!-- STEP 1: Your Cart View -->
+    <div id="cartStep1" class="drawer-step">
+      <div class="drawer-header">
+        <div>
+          <small class="drawer-eyebrow">YOUR SELECTION</small>
+          <h3>Your cart</h3>
+        </div>
+        <button class="close-drawer-btn" onclick="closeCartDrawer()">✕</button>
+      </div>
+
+      <div class="drawer-body" id="drawerCartList">
+        <p class="empty-msg">Your Jumia cart is empty. Click + on any item to add it!</p>
+      </div>
+
+      <div class="drawer-footer">
+        <div class="subtotal-row">
+          <span>Subtotal</span>
+          <strong id="drawerSubtotal">GH₵ 0.00</strong>
+        </div>
+        <p class="drawer-note">Review your items and provide your delivery details at checkout.</p>
+        <button class="jumia-full-btn" onclick="goToDeliveryStep()">Proceed to checkout</button>
+      </div>
+    </div>
+
+    <!-- STEP 2: Delivery Information Form -->
+    <div id="cartStep2" class="drawer-step" style="display: none;">
+      <div class="drawer-header">
+        <div>
+          <small class="drawer-eyebrow">ALMOST THERE</small>
+          <h3>Delivery information</h3>
+        </div>
+        <button class="close-drawer-btn" onclick="closeCartDrawer()">✕</button>
+      </div>
+
+      <form class="drawer-body delivery-form" onsubmit="submitDemoOrder(event)">
+        <p class="drawer-note">Please provide your details so your order can be identified and delivered.</p>
+        
+        <label>Full name</label>
+        <input type="text" id="custName" placeholder="e.g. Ama Mensah" required />
+
+        <label>Location / delivery address</label>
+        <input type="text" id="custLocation" placeholder="e.g. East Legon, Accra" required />
+
+        <label>Phone number</label>
+        <input type="tel" id="custPhone" placeholder="e.g. 024 123 4567" required />
+
+        <label>Email address</label>
+        <input type="email" id="custEmail" placeholder="e.g. ama@example.com" required />
+
+        <div class="form-btn-row">
+          <button type="button" class="back-outline-btn" onclick="backToCartStep()">Back</button>
+          <button type="submit" class="jumia-full-btn">Submit order →</button>
+        </div>
+        <small class="demo-disclaimer">This is an educational shop demonstration. No real payment will be taken.</small>
+      </form>
+    </div>
+
+    <!-- STEP 3: Order Submitted & Tracking Code -->
+    <div id="cartStep3" class="drawer-step" style="display: none;">
+      <div class="drawer-header">
+        <div>
+          <small class="drawer-eyebrow" style="color:#2E7D32;">✓ ORDER SUBMITTED</small>
+          <h3>Thank you for your order!</h3>
+        </div>
+        <button class="close-drawer-btn" onclick="closeCartDrawer()">✕</button>
+      </div>
+
+      <div class="drawer-body success-view">
+        <p class="drawer-note">Your order has been recorded in this demonstration.</p>
+
+        <div class="tracking-box">
+          <small>Your order tracking code</small>
+          <div class="tracking-code-display" id="generatedTrackingCode">JUM-849201</div>
+          <button type="button" class="copy-code-btn" onclick="copyTrackingCode()">📋 Copy tracking code</button>
+        </div>
+
+        <p class="drawer-note">Please keep this tracking code safe. You will need to present or provide it when tracking or identifying your order and receiving your items.</p>
+
+        <button class="jumia-full-btn" onclick="resetAndContinue()">Continue shopping</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+//
+<!-- Sign-In Modal -->
+<div class="cart-backdrop" id="signInBackdrop" onclick="if(event.target===this) closePopups()">
+  <div class="popup-box">
+    <div class="popup-top">
+      <h3>Welcome to Jumia 🇬🇭</h3>
+      <button class="close-drawer-btn" onclick="closePopups()">✕</button>
+    </div>
+    <p class="drawer-note">Sign in with your email or Ghana phone number to manage orders.</p>
+    <form onsubmit="handleSignIn(event)" class="delivery-form">
+      <label>Email or Phone Number</label>
+      <input type="text" id="loginUser" placeholder="e.g. 024 123 4567 or ama@gmail.com" required />
+      <label>Password</label>
+      <input type="password" placeholder="Enter your password" required />
+      <button type="submit" class="jumia-full-btn">Continue</button>
+    </form>
+  </div>
+</div>
+
+<!-- Track Order Modal (Uses the tracking code generated at checkout!) -->
+<div class="cart-backdrop" id="trackBackdrop" onclick="if(event.target===this) closePopups()">
+  <div class="popup-box">
+    <div class="popup-top">
+      <h3>📦 Track Your Order</h3>
+      <button class="close-drawer-btn" onclick="closePopups()">✕</button>
+    </div>
+    <p class="drawer-note">Paste your Jumia tracking code (e.g. <strong>JUM-GH-492815</strong>) below:</p>
+    <div class="delivery-form">
+      <input type="text" id="trackCodeInput" placeholder="Enter tracking code..." />
+      <button type="button" class="jumia-full-btn" onclick="checkOrderStatus()">Track Package</button>
+    </div>
+    <div id="trackResult" class="track-status-card" style="display:none;"></div>
+  </div>
+</div>
+
+<!-- Mini Live Chat Widget -->
+<div class="chat-widget" id="liveChatBox" style="display:none;">
+  <div class="chat-header">
+    <span>💬 Jumia Ghana Support</span>
+    <button onclick="document.getElementById('liveChatBox').style.display='none'">✕</button>
+  </div>
+  <div class="chat-messages" id="chatMessages">
+    <div class="bot-msg">Akwaaba! 👋 How can we help you today in Accra or nationwide?</div>
+  </div>
+  <div class="chat-input-row">
+    <input type="text" id="chatInput" placeholder="Type a message..." onkeypress="if(event.key==='Enter') sendChatMsg()" />
+    <button onclick="sendChatMsg()">Send</button>
+  </div>
+</div>
+
+
+<script src="shopping.js"></script>
+
+            </body>
+            </html>
